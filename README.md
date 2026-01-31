@@ -4,14 +4,17 @@ This project contains automated tests for the SwiftTranslator Singlish to Sinhal
 
 ## Project Overview
 
+..
 This test suite validates the functionality of the SwiftTranslator web application by testing:
+
 - 24 positive functional scenarios
-- 10 negative functional scenarios  
+- 10 negative functional scenarios
 - 1 UI-related test scenario
 
 ## Prerequisites
 
 Before running the tests, ensure you have the following installed:
+
 - Node.js (version 16 or higher)
 - npm (comes with Node.js)
 
@@ -91,6 +94,7 @@ npm run report
 ### Positive Functional Tests (24 scenarios)
 
 The test suite covers:
+
 - **Sentence Structures**: Simple, compound, and complex sentences
 - **Question Forms**: Various interrogative patterns
 - **Command Forms**: Direct and polite imperatives
@@ -104,6 +108,7 @@ The test suite covers:
 ### Negative Functional Tests (10 scenarios)
 
 Tests for robustness including:
+
 - Missing spaces between words
 - Multiple consecutive spaces
 - Line breaks in input
@@ -120,6 +125,7 @@ Tests for robustness including:
 ## Test Data Structure
 
 Each test case includes:
+
 - **Test Case ID**: Unique identifier (e.g., Pos_Fun_001)
 - **Name**: Descriptive test name
 - **Input**: Singlish text to translate
@@ -131,6 +137,7 @@ Each test case includes:
 ## Configuration
 
 Test timeouts and settings can be modified in `playwright.config.js`:
+
 - Default timeout: 60 seconds
 - Expect timeout: 10 seconds
 - Retries: 0 (can be increased for flaky tests)
@@ -147,6 +154,7 @@ Test timeouts and settings can be modified in `playwright.config.js`:
 ### Installation Issues
 
 1. **Node.js Version**: Ensure you're using Node.js 16+
+
    ```bash
    node --version
    ```
@@ -160,6 +168,7 @@ Test timeouts and settings can be modified in `playwright.config.js`:
 ### Browser Issues
 
 If Playwright browsers aren't working:
+
 ```bash
 npx playwright install --force chromium
 ```
@@ -167,6 +176,7 @@ npx playwright install --force chromium
 ## Test Results
 
 Test results are saved in the `test-results/` directory:
+
 - HTML report: `test-results/html-report/`
 - JSON results: `test-results/test-results.json`
 - Screenshots/Videos: `test-results/artifacts/`
